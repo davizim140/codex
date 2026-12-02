@@ -1,5 +1,10 @@
-// URL de um backend HTTPS compatível com as ações do site.
-// GitHub Pages publica apenas estes arquivos; nunca coloque senhas ou tokens aqui.
+// Firebase web config is public client configuration, not a server secret.
+// Fill these values from Firebase Console > Project settings > Your apps.
 window.CADERNO_CONFIG = {
-  apiBase: "",
+  firebase: {
+    apiKey: "",
+    authDomain: "",
+    projectId: "",
+    appId: ""
+  }
 };
